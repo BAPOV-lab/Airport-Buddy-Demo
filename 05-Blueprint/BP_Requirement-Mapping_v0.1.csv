@@ -1,0 +1,10 @@
+Requirement,Proposed Blueprint element,Type,Status
+FR-003/FR-004,Add flight step with validation,Step,Proposed
+FR-007/FR-008,Checklist step with progress,Step,Proposed
+FR-011/FR-012,Baggage rule lookup,Data page,Proposed
+FR-009/FR-010,Guided steps by route type,Decision rule,Proposed
+FR-013/FR-014,Directions content,Content,Proposed
+FR-015/FR-016,Facility search,Data page,Proposed
+FR-017,Language packs,Localization,Proposed
+FR-018/FR-023,Profile and accessibility preferences without ID numbers,Data object,Proposed
+FR-020,Source and last-updated fields,Data field,Proposed
