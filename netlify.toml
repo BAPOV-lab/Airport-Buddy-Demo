@@ -1,0 +1,3 @@
+# Netlify settings: serve the prototype folder, no build step needed
+[build]
+  publish = "04-Product-Prototype/app"
